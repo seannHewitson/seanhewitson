@@ -27,3 +27,12 @@
   @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
   @media print { @page { margin:15mm; } :root { --paper:#ffffff; --ink:#000000; --muted:#414141; --line:#cccccc; color-scheme:light; font-size:10pt; background:white; color:black; } .wrap { width:100%; } .header,.hero-top,.hero-actions,.hero-foot,.work,.open-source,.contact,.footer,.print-button,.skip-link,.image-dialog { display:none!important; } .hero { padding:0 0 18px; } h1 { font-size:0; padding:0; letter-spacing:0; } h1::before { content:'Sean Hewitson'; font-size:28pt; } h1 span { display:none; } .hero-bottom { padding:10px 0 0; } .hero-bottom p { font-size:10pt; } .hero-bottom::after { content:'Senior Software Engineer · Plymouth, UK\A hello@seanhewitson.com · seanhewitson.com'; white-space:pre-line; font-size:10pt; line-height:1.8; } .hero-bottom { display:block; } .experience { background:white; border:0; padding:10px 0; } .experience-layout { display:block; } .experience-intro .eyebrow,.experience-intro>p { display:none; } .experience-intro h2 { font-size:18pt; margin:0 0 14px; letter-spacing:0; } .experience-intro h2 br { display:none; } .job { break-inside:avoid; padding:12px 0; } .job h3 { font-size:14pt; letter-spacing:0; } .job .role,.job ul { font-size:10pt; } .job ul { margin-top:7px; } .job-top { margin-bottom:5px; font-size:9pt; } .current { display:none; } .about { display:block; padding:18px 0 0; } .about-intro { display:none; } .skills { display:grid; grid-template-columns:1fr 1fr; gap:14px; } .skill-group { padding:0; border:0; break-inside:avoid; } .skill-group h3 { font-size:9pt; margin-bottom:5px; } .skill-group ul { font-size:9pt; gap:3px 10px; } }
 }
+
+@layer components {
+  .project-image.app-preview { display:flex; flex-direction:column; padding-bottom:20px; }
+  .app-preview .image-top { flex:none; margin-bottom:18px; }
+  .app-screens { display:flex; justify-content:center; gap:12px; min-height:0; flex:1; }
+  .project-image .app-screens img { height:100%; width:auto; min-width:0; max-width:calc((100% - 24px) / 3); object-fit:contain; border-radius:5px; box-shadow:none; }
+  .screenshot-actions { display:flex; gap:18px; flex-wrap:wrap; }
+  .image-dialog img { max-height:72vh; object-fit:contain; }
+}
