@@ -31,7 +31,7 @@ Reviewed on 22 September 2026.
 - Bookahead description: https://www.bookahead.co.uk and the existing Bookahead source.
 - Technologies verified against local Bookahead booking-app/platform/data and TV tiempo package manifests, along with technologies on the original portfolio. Tools listed do not imply a particular proficiency rating.
 - TV tiempo screenshots refreshed on 12 December 2026 from the approved 1.3.0 App Store artwork: `01-home.png`, `02-swipe.png`, and `08-tonight.png` in the TV tiempo project's `output/app-store-previews-1.3.0/` directory. Optimised to WebP, with Home, Swipe, and Tonight available in the screenshot viewer.
-- Bookahead imagery is unchanged pending fresh iOS app screenshots; the existing images show the website and storefront.
+- Bookahead screenshots refreshed on 12 December 2026 from Sean's supplied iOS captures of Harbour & Bloom staging. Photos 1–5 and 7 show Today, bookings, payment overview, calendar, customers, and appointment details. Photo 6 duplicates the customer screen and is omitted. Images are converted to WebP without altering the UI. Tap to Pay copy follows Sean's supplied product description.
 - Employment dates are retained from the existing portfolio, including Instinct Digital's current position.
 
 The production canonical origin is `https://seanhewitson.com`. Keep `astro.config.mjs`, page canonical/schema/Open Graph URLs, and `public/robots.txt` aligned if the domain changes.
